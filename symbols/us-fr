@@ -1,0 +1,9 @@
+// US international AltGr, adapté au français : AltGr+A = à, AltGr+C = ç, AltGr+, = © (permutés)
+default partial alphanumeric_keys
+xkb_symbols "basic" {
+    include "us(altgr-intl)"
+    name[Group1] = "English (US, intl. AltGr, adapté FR)";
+    key <AC01> { [ a, A, agrave, Agrave ] };
+    key <AB03> { [ c, C, ccedilla, Ccedilla ] };
+    key <AB08> { [ comma, less, copyright, cent ] };
+};
